@@ -1,0 +1,18 @@
+@relation employeen
+@attribute Gender {Male,Female}
+@attribute Age {Young,Middle,Senior}
+@attribute Experience {Low,Medium,High}
+@attribute Salary {Low,High}
+@attribute Promotion {Yes,No}
+
+@data
+Male,Young,Low,Low,No
+Male,Young,Medium,Low,No
+Female,Middle,Medium,High,Yes
+Female,Senior,High,High,Yes
+Male,Middle,High,High,Yes
+Female,Young,Low,Low,No
+Male,Senior,Medium,High,Yes
+Female,Middle,Medium,Low,Yes
+Male,Young,High,High,Yes
+Female,Senior,Low,Low,No
